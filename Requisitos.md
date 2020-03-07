@@ -44,13 +44,18 @@ O programa deve gerar um horário que seja compatível com as seguintes condiç�
 **Usabilidade**
 
 - RN01: O sistema possuirá, em todas as telas, uma seção de ajuda, que explique o que o usuário pode fazer no momento.
+- RN02: O sistema possuirá, no mínimo, suporte total para a língua Português Brasileiro.
 
 **Licença**
 
-- RN02: O software será distribuído com uma licença livre.
+- RN03: O software será distribuído com uma licença livre.
 
 **Navegação e Layout**
 
-- RN03: O sistema contará com uma interface coerente, sempre no mesmo estilo.
-- RN04: O sistema deverá ser compatível com as resoluções 800x600, 1024x768 e 1420x768.
+- RN04: O sistema contará com uma interface coerente, sempre no mesmo estilo.
+- RN05: O sistema deverá ser compatível com as resoluções 800x600, 1024x768 e 1420x768.
 
+**Documentação do Sistema**
+
+- RN06: Deve haver uma página de documentação para caso de uso do sistema;
+- RN07: Deve haver videoaulas cobrindo casos de uso básicos.
