@@ -5,6 +5,7 @@
 | Data     | Versão | Descrição                 | Autor     | 
 | :------: | :----: | :-----------------------: | :-------: | 
 | 29/02/20 | 0.1    | Inicializando documento   | Léo Hardt |
+| 07/03/20 | 0.2    | Adicionando Requisitos    | Léo Hardt |
 
 ## Requisitos do Horário
 
@@ -40,11 +41,11 @@ O programa deve gerar um horário que seja compatível com as seguintes condiç�
 
 ## Requisitos Não Funcionais
 
-### Usabilidade
+**Usabilidade**
 
 - RN01: O sistema possuirá, em todas as telas, uma seção de ajuda, que explique o que o usuário pode fazer no momento.
 
-### Licença
+**Licença**
 
 - RN02: O software será distribuído com uma licença livre.
 
