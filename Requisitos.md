@@ -30,10 +30,26 @@ O programa deve gerar um horário que seja compatível com as seguintes condiç�
 
 ## Requisitos Funcionais
 
-- **RF01**: Lorem ipsum dolor sit amet consecteur adiscipling elit.
+- RF01: O usuário poderá criar universos;
+- RF02: O usuário que criar um universo poderá criar uma senha para proteger o mesmo de alterações alheias; 
+- RF03: O usuário poderá gerenciar todas as informações a respeito de um universo;
+- RF04: O usuário poderá fazer backup dos dados relativos a um universo a qualquer momento;
+- RF05: O usuário poderá importar um backup a qualquer momento;
+- RF06: O usuário poderá desfazer e refazer suas últimas 10 ações, de forma que nada será perdido por acidente;
+- RF07: O usuário poderá criar relatórios relativos aos dados de um universo a qualquer momento.
 
 ## Requisitos Não Funcionais
 
-- **RN01**: Lorem ipsum dolor sit amet consecteur adiscipling elit.
+### Usabilidade
 
+- RN01: O sistema possuirá, em todas as telas, uma seção de ajuda, que explique o que o usuário pode fazer no momento.
+
+### Licença
+
+- RN02: O software será distribuído com uma licença livre.
+
+### Navegação e Layout
+
+- RN03: O sistema contará com uma interface coerente, sempre no mesmo estilo.
+- RN04: O sistema deverá ser compatível com as resoluções 800x600, 1024x768 e 1420x768.
 
