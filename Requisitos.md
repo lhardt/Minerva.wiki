@@ -49,7 +49,7 @@ O programa deve gerar um horário que seja compatível com as seguintes condiç�
 
 - RN02: O software será distribuído com uma licença livre.
 
-### Navegação e Layout
+**Navegação e Layout**
 
 - RN03: O sistema contará com uma interface coerente, sempre no mesmo estilo.
 - RN04: O sistema deverá ser compatível com as resoluções 800x600, 1024x768 e 1420x768.
