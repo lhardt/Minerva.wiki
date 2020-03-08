@@ -6,6 +6,7 @@
 | :------: | :----: | :-----------------------: | :-------: | 
 | 29/02/20 | 0.1    | Inicializando documento   | Léo Hardt |
 | 07/03/20 | 0.2    | Adicionando Requisitos    | Léo Hardt |
+| 08/03/20 | 0.3    | Mais um                   | Léo Hardt |
 
 ## Requisitos do Horário
 
@@ -15,6 +16,7 @@ O programa deve gerar um horário que seja compatível com as seguintes condiç�
 - HC01: Nenhum professor pode ministrar duas aulas ao mesmo tempo;
 - HC02: Nenhuma turma pode ter aula de duas turmas ao mesmo tempo;
 - HC03: O número de períodos utilizados para uma disciplina por uma turma deve ser exatamente igual ao especificado pelo usuário;
+- HC04: Somente um professor deve ministrar uma disciplina para uma turma;
 
 **Requisitos Opcionais** ou *Optional Constraints*:
 - OC01: O professor deverá ou não ter um conjunto de períodos para a elaboração de suas aulas;
