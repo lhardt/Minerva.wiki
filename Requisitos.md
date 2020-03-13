@@ -7,6 +7,7 @@
 | 29/02/20 | 0.1    | Inicializando documento   | Léo Hardt |
 | 07/03/20 | 0.2    | Adicionando Requisitos    | Léo Hardt |
 | 08/03/20 | 0.3    | Mais um                   | Léo Hardt |
+| 12/03/20 | 0.4    | Salas e Edições Pequenas  | Léo Hardt |
 
 ## Requisitos do Horário
 
@@ -14,22 +15,28 @@ O programa deve gerar um horário que seja compatível com as seguintes condiç�
 
 **Requisitos Obrigatórios** ou *Hard Constraints*:
 - HC01: Nenhum professor pode ministrar duas aulas ao mesmo tempo;
-- HC02: Nenhuma turma pode ter aula de duas turmas ao mesmo tempo;
-- HC03: O número de períodos utilizados para uma disciplina por uma turma deve ser exatamente igual ao especificado pelo usuário;
-- HC04: Somente um professor deve ministrar uma disciplina para uma turma;
+- HC02: Nenhuma turma pode ter aula de duas disciplinas ao mesmo tempo;
+- HC03: O número de períodos utilizados para uma disciplina por uma turma deve ser exatamente o especificado pelo usuário;
+- HC04: Um único grupo de professores é responsável por ministrar todas as aulas de uma disciplina de uma turma;
+- HC05: Uma sala pode ser ocupada, no máximo, por uma aula em qualquer dado período;
+- HC06: Nenhuma sala será ocupada acima de sua capacidade;
+- HC07: Nenhuma aula será dada em uma sala que não tenha as características necessárias;
 
 **Requisitos Opcionais** ou *Optional Constraints*:
 - OC01: O professor deverá ou não ter um conjunto de períodos para a elaboração de suas aulas;
 - OC02: Algumas aulas poderão ser previamente fixadas em alguns horários;
-- OC03: Algumas turmas podem ter um número máximo de aulas por dia por grupos de disciplina;
-- OC04: Alguns professores podem ter um número máximo de aulas por dia por grupos de turmas;
-- OC05: Pode haver, para cada turma, um horário fixo de entrada e de saída da instituição;
-- OC06: Pode haver, para cada turma, a possibilidade de períodos vagos entre aulas;
+- OC03: Algumas professores poderão ser previamente fixados para ministrar algumas aulas;
+- OC04: Algumas salas poderão ser previamente fixadas para abrigar algumas aulas;
+- OC05: Algumas turmas podem ter um número máximo de aulas por dia por grupos de disciplina;
+- OC06: Alguns professores podem ter um número máximo de aulas por dia por grupos de turmas;
+- OC07: Pode haver, para cada turma, um horário fixo de entrada e de saída da instituição;
+- OC08: Pode haver, para cada turma, a possibilidade de períodos vagos entre aulas;
 
 **Requisitos Ideais** ou *Soft Constraints*:
 - SC01: As preferências de aula de cada turma, considerando o período em que a aula é dada;
 - SC02: As preferências de aula de cada professor, considerando o período em que a aula é dada;
 - SC03: Algumas disciplinas têm preferência quanto ao número de aulas geminadas;
+- SC04: Podem ser definidas ordens de preferência por cada professor para o uso de salas para cada característica; 
 
 ## Requisitos Funcionais
 
