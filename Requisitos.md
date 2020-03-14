@@ -8,6 +8,7 @@
 | 07/03/20 | 0.2    | Adicionando Requisitos    | Léo Hardt |
 | 08/03/20 | 0.3    | Mais um                   | Léo Hardt |
 | 12/03/20 | 0.4    | Salas e Edições Pequenas  | Léo Hardt |
+| 14/03/20 | 0.5    | Adicionando mais um       | Léo Hardt |
 
 ## Requisitos do Horário
 
@@ -31,6 +32,7 @@ O programa deve gerar um horário que seja compatível com as seguintes condiç�
 - OC06: Alguns professores podem ter um número máximo de aulas por dia por grupos de turmas;
 - OC07: Pode haver, para cada turma, um horário fixo de entrada e de saída da instituição;
 - OC08: Pode haver, para cada turma, a possibilidade de períodos vagos entre aulas;
+- OC09: Uma sala pode ter disponibilidade limitada durante a semana;
 
 **Requisitos Ideais** ou *Soft Constraints*:
 - SC01: As preferências de aula de cada turma, considerando o período em que a aula é dada;
