@@ -5,8 +5,8 @@
 | Professor      | Teacher    | Lehrer      | Quem ministra aulas                                                    |
 | Turma          | Class      | Klass       | -                                                                      |
 | Sala           | Class      | Klassenraum | -                                                                      |
-| Aula           | Lesson     | Stunde (?)  | Um encontro entre uma turma e um professor                             |
-| Período        | Period     | Stunde (?)  | -                                                                      |
+| Aula           | Lesson     | Lektion (?) | Um encontro entre uma turma e um professor                             |
+| Período        | Period     | Stunde      | -                                                                      |
 | Disciplina     | Subject    | Fach        | -                                                                      |
 | Grade Horária  | Timetable  | Stundenplan | O conjunto de todos os horários da escola                              |
 | Aula Geminada  | Double Period  | Doppelstunde | Uma aula alocada em adjacente a outra com mesma turma e mesma disciplina |
