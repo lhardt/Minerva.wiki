@@ -9,8 +9,8 @@
 | Período        | Period     | Stunde      | -                                                                      |
 | Disciplina     | Subject    | Fach        | -                                                                      |
 | Grade Horária  | Timetable  | Stundenplan | O conjunto de todos os horários da escola                              |
-| A. Análogas    | Analogous C.|          | Aulas com turma, disciplina, professor e sala iguais                     |
-| Aula Geminada  | Double Period  | Doppelstunde | Uma aula alocada adjacente a uma análoga sua                      |
+| Aulas Análogas | Analogous Classes|       | Aulas com turma, disciplina, professor e sala iguais                   |
+| Aula Geminada  | Double Period | Doppellektion | Uma aula alocada adjacente a uma análoga sua                      |
 | Restrição      | Constraint |           | Tudo aquilo que limita as possibilidades de criação do horário           |
 | R. Ideal       | Soft C.    |           | Restrição que pode ser violada sem criar uma grade horária impossível    |
 | R. Obrigatória | Hard C.    |           | Restrição que não pode ser violada sem criar uma grade horária impossível|
