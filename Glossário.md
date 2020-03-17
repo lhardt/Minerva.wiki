@@ -8,7 +8,8 @@
 | Aula           | Lesson     | Lektion (?) | Um encontro entre uma turma e um professor                             |
 | Período        | Period     | Stunde      | -                                                                      |
 | Disciplina     | Subject    | Fach        | -                                                                      |
-| Grade Horária  | Timetable  | Stundenplan | O conjunto de todos os horários da escola                              |
+| Ciclo (semana) | Cycle (week)| Zyklus (Woche) | O tamanho do cronograma (geralmente uma semana                     |
+| Grade Horária  | Timetable  | Stundenplan | O conjunto de todos os horários de todas as aulas da escola            |
 | Aulas Análogas | Analogous Classes|       | Aulas com turma, disciplina, professor e sala iguais                   |
 | Aula Geminada  | Double Period | Doppellektion | Uma aula alocada adjacente a uma análoga sua                      |
 | Restrição      | Constraint |           | Tudo aquilo que limita as possibilidades de criação do horário           |
