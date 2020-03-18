@@ -16,7 +16,7 @@ O programa deve gerar um horário que seja compatível com as seguintes condiç�
 
 **Requisitos Obrigatórios** ou *Hard Constraints*:
 - HC01: Nenhum professor pode ministrar duas aulas ao mesmo tempo;
-- HC02: Nenhuma turma pode ter aula de duas disciplinas ao mesmo tempo;
+- HC02: Nenhuma turma pode ter duas aulas ao mesmo tempo;
 - HC03: O número de períodos utilizados para uma disciplina por uma turma deve ser exatamente o especificado pelo usuário;
 - HC04: Um único grupo de professores é responsável por ministrar todas as aulas de uma disciplina de uma turma;
 - HC05: Uma sala pode ser ocupada, no máximo, por uma aula em qualquer dado período;
