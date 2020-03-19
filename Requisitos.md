@@ -15,11 +15,11 @@
 
 **Pressuposições** ou *Assumptions*
 
-- PS01: O cronograma abrange um Ciclo, que é dividido em Dias e Períodos;
-- PS02: Há um número fixo de dias em um ciclo;
-- PS03: Há um número fixo de períodos em um dia, que é o mesmo para qualquer outro dia;
-- PS04: Todos os períodos tem igual tamanho;
-- PS05: O currículo de uma turma para cada disciplina é um número exato de períodos por ciclo;
+- AS01: O cronograma abrange um Ciclo, que é dividido em Dias e Períodos;
+- AS02: Há um número fixo de dias em um ciclo;
+- AS03: Há um número fixo de períodos em um dia, que é o mesmo para qualquer outro dia;
+- AS04: Todos os períodos tem igual tamanho;
+- AS05: O currículo de uma turma para cada disciplina é um número exato de períodos por ciclo;
 
 **Requisitos Obrigatórios** ou *Hard Constraints*:
 - HC01: Nenhum professor pode ministrar duas aulas ao mesmo tempo;
