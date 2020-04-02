@@ -11,6 +11,7 @@
 | 14/03/20 | 0.5    | Adicionando mais um       | Léo Hardt |
 | 18/03/20 | 0.6    | Pressuposições            | Léo Hardt |
 | 31/03/20 | 0.7    | Mais um                   | Léo Hardt |
+| 01/04/20 | 0.8    | Um soft                   | Léo Hardt |
 ## Requisitos do Horário
 
 **Pressuposições** ou *Assumptions*
@@ -36,8 +37,10 @@
 **Requisitos Flexíveis** ou *Soft Constraints*:
 - SC01: As preferências de aula de cada turma, considerando o período em que a aula é dada;
 - SC02: As preferências de aula de cada professor, considerando o período em que a aula é dada;
-- SC03: Algumas disciplinas têm preferência quanto ao número de aulas geminadas;
-- SC04: Podem ser definidas ordens de preferência por cada professor para o uso de salas para cada característica; 
+- SC03: As preferências de cada par professor-disciplina, considerando o período em que a aula é dada;
+- SC04: As preferências de cada sala considerando o período em que a aula é dada;
+- SC05: As preferências de geminação de alguns pares professor-disciplina;
+- SC06: Podem ser definidas ordens de preferência por cada professor para o uso de salas para cada característica; 
 			
 **Requisitos Opcionais Rígidos** ou *Hard Optional Constraints*:
 - OC01  A escola pode escolher operar em um subconjunto dos períodos de um ciclo;				
